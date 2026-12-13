@@ -102,7 +102,7 @@ Other examples: `ex1_hello` … `ex5_shooter` in `examples/` (compile each the s
 Exit status: `0` success, `1` compilation errors, `2` usage / I/O error.
 Errors show `file:line:col`, the source line and a caret, grouped as lexical, syntax or semantic.
 
-## Project layout
+## Project structure
 ```
 src/lexer/lexer.l          lexical analysis (Flex)
 src/parser/parser.y        grammar, AST construction, syntax-error messages (Bison)
