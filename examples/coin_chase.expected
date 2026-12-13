@@ -1,0 +1,6 @@
+-- game 'CoinChase': PLAYING after 60 frame(s)
+   Coin: position=VECTOR2(200.0, 160.0)
+   Chaser: position=VECTOR2(540.0, 380.0) speed=1.0 ticks=60
+   Player: position=VECTOR2(320.0, 240.0) score=0 lives=3 step=20
+   + 3 spawned instance(s) alive
+[exit 0]
