@@ -44,7 +44,7 @@ static void print_context(int line, int col) {
 
 /* Diagnostics can be collected ("batched") and printed sorted by position.
  * Semantic analysis uses this: it works in several passes, so its errors are
- * found out of source order, but the user wants to read them top to bottom. */
+ * found out of source order, but the user wants to read them top to bottom.  */
 typedef struct { int line, col; char label[24]; char *msg; } Diag;
 static Diag *batch = NULL;
 static int   batch_n = 0, batch_cap = 0, batching = 0;

@@ -2,7 +2,7 @@
  *
  * Usage: gsc-lex file.gs   (prints the token stream; errors go to stderr)
  * yylval / yylloc are normally defined by Bison's generated parser; this
- * driver is linked WITHOUT the parser, so it defines them itself. */
+ * driver is linked WITHOUT the parser, so it defines them itself.  */
 
 #include <stdio.h>
 #include "errors.h"

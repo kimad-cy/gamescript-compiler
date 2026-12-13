@@ -31,7 +31,7 @@ int yylex(void);
 extern YYLTYPE yylloc;
 extern GsValue yylval;
 
-/* One line per token:  line:col  NAME  value */
+/* One line per token:  line:col  NAME  value    */
 int dump_tokens(void) {
     int tok, count = 0;
     while ((tok = yylex()) != 0) {

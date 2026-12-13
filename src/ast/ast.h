@@ -161,6 +161,6 @@ int name_count(const Name *n);
 
 extern GameDecl *g_ast;                /* result of parsing */
 
-void ast_print(const GameDecl *g);     /* --ast: indented dump to stdout */
+void ast_print(const GameDecl *g);     /* --ast: indented dump to stdout  */
 
 #endif
